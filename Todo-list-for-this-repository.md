@@ -1,5 +1,8 @@
 Todo for this repository:
 
+In general:
+- [ ] Research how TeXstudio exports pdf. Regarding final file and all auxfiles
+
 On Github:
 - [ ] Re-write README with only instruction on how to download and to get started
 - [ ] Re-organize the repository to be by exercise and not by workshop
