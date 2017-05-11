@@ -2,7 +2,7 @@ Todo for this repository:
 
 **In general:**
 - [x] Research how TeXstudio exports pdf. Regarding final file and all auxfiles. 
-- [ ] Set up new workshop for thursday May 18th. Invite Min, Rebecca, Vanessa, Wenqing, Michael, Astrid, Saahil. - Mrijan
+- [ ] Set up new workshop for thursday May 18th. Invite Min, Rebecca, Vanessa, Wenqing, Michael, Astrid, Saahil, Lars. - Mrijan
 
 **On Github:**
 - [x] Re-write README with only instruction on how to download and to get started
@@ -35,8 +35,8 @@ Todo for this repository:
 - [ ]  
 
 **In Stata export exercise folder:**
-- [ ] Remove slashes from commands - Kristoffer
-- [ ] Remove pre-filled file paths
+- [ ] Remove slashes from commands - Mrijan
+- [ ] Remove pre-filled file paths - Mrijan
 
 **In R export exercise folder:**
 - [ ] 
