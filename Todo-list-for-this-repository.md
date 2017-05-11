@@ -5,11 +5,11 @@ In general:
 
 On Github:
 - [ ] Re-write README with only instruction on how to download and to get started
-- [ ] Re-organize the repository to be by exercise and not by workshop
+- [x] Re-organize the repository to be by exercise and not by workshop
 
 In setup TeXstudio folder:
-- [ ] Create folder with instructions on how to set up TeXstudio and run Hello World.tex.
-- [ ] Make reference to this folder in README
+- [ ] Create instructions on how to set up TeXstudio and run Hello World.tex.
+- [x] Make reference to this folder in README
 
 In exercise 1 folder (Basic Appendix):
 - [ ] Add an exercise to set up the folder
