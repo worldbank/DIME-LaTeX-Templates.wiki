@@ -2,6 +2,7 @@ Todo for this repository:
 
 **In general:**
 - [x] Research how TeXstudio exports pdf. Regarding final file and all auxfiles. 
+- [ ] Set up new workshop for thursday May 18th. Invite Min, Rebecca, Vanessa, Wenqing, Michael, Astrid, Saahil. - Mrijan
 
 **On Github:**
 - [x] Re-write README with only instruction on how to download and to get started
