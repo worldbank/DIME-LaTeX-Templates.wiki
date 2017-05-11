@@ -6,7 +6,7 @@ Todo for this repository:
 
 **On Github:**
 - [x] Re-write README with only instruction on how to download and to get started
-- [ ] Spell check README - mrijan
+- [x] Spell check README - mrijan
 - [x] Re-organize the repository to be by exercise and not by workshop
 
 **In setup TeXstudio folder:**
