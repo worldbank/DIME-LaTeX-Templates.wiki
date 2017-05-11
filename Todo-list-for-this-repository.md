@@ -1,16 +1,16 @@
 Todo for this repository:
 
 **In general:**
-- [x] Research how TeXstudio exports pdf. Regarding final file and all auxfiles. 
+- [x] Research how TeXstudio exports pdf. Regarding final file and all .aux files. 
 - [x] Set up new workshop for thursday May 18th. Invite Min, Rebecca, Vanessa, Wenqing, Michael, Astrid, Saahil, Lars. - Mrijan
 
 **On Github:**
 - [x] Re-write README with only instruction on how to download and to get started
-- [x] Spell check README - mrijan
+- [x] Spell check README - Mrijan
 - [x] Re-organize the repository to be by exercise and not by workshop
 
 **In setup TeXstudio folder:**
-- [x] Create instructions on how to set up TeXstudio and run Hello World.tex. - Mrijan
+- [x] Create instructions on how to set up TeXstudio and run HelloWorld.tex. - Mrijan
 - [x] Make reference to this folder in README
 - [ ] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio - Mrijan
 
@@ -19,7 +19,7 @@ Todo for this repository:
 - [ ] Explain the aux files - Kristoffer
 - [ ] Remove packages that are not absolutely needed from blank template - Luiza
 - [ ] Generate all the files needed for this exercise and provide them in a raw folder. Two tables and a graph. - Luiza
-- [ ] Move challening exercise to Ex 2
+- [ ] Move challenging exercise to Ex 2
 - [X] Edit exercises to export files: Make reference to Stata folder instead of having different tasks for each exported file. This exercise should consist on changing the path globals and running the do file
 - [X] Add an exercise to find out what your file path is by dragging an image to the blank file
 - [X] Instead of having people open the templates, just have them type the code for each exercise
