@@ -1,18 +1,18 @@
 Todo for this repository:
 
-*In general:*
+**In general:**
 - [x] Research how TeXstudio exports pdf. Regarding final file and all auxfiles. 
 
-*On Github:*
+**On Github:**
 - [x] Re-write README with only instruction on how to download and to get started
 - [x] Re-organize the repository to be by exercise and not by workshop
 
-*In setup TeXstudio folder:*
+**In setup TeXstudio folder:**
 - [ ] Create instructions on how to set up TeXstudio and run Hello World.tex. - Mrijan
 - [x] Make reference to this folder in README
 - [ ] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio
 
-*In exercise 1 folder (Basic Appendix):*
+**In exercise 1 folder (Basic Appendix):**
 - [ ] Add an exercise to set up the folder
 - [ ] Generate all the files needed for this exercise and provide them in a raw folder. Two tables and a graph.
 - [ ] Explain the aux files
@@ -22,16 +22,16 @@ Todo for this repository:
 - [X] Make clear they should add the code for each exercise instead of starting a new file 
 - [X] Add exercises to create the list of figures/tables and title
 
-*In exercise 2 folder (Advance Appendix):*
+**In exercise 2 folder (Advance Appendix):**
 - [ ] Explain the usage of labels (\ref and tab:)
 - [ ] Add exercises to create sections
 - [ ] Add exercises to create a table of contents
 
-*In exercise 3 folder (Full Document):*
+**In exercise 3 folder (Full Document):**
 - [ ]  
 
-*In Stata export exercise folder:*
+**In Stata export exercise folder:**
 - [ ] Remove all file paths (?)
 
-*In R export exercise folder:*
+**In R export exercise folder:**
 - [ ] 
