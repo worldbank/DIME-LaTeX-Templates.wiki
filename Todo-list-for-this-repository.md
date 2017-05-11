@@ -13,6 +13,7 @@ In setup TeXstudio folder:
 
 In exercise 1 folder (Basic Appendix):
 - [ ] Add an exercise to set up the folder
+- [ ] Explain the aux files
 - [X] Edit exercises to export files: Make reference to Stata folder instead of having different tasks for each exported file. This exercise should consist on changing the path globals and running the do file
 - [X] Add an exercise to find out what your file path is by dragging an image to the blank file
 - [ ] Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio
