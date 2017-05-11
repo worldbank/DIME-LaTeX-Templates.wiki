@@ -13,9 +13,10 @@ Todo for this repository:
 - [ ] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio
 
 **In exercise 1 folder (Basic Appendix):**
-- [ ] Add an exercise to set up the folder
-- [ ] Generate all the files needed for this exercise and provide them in a raw folder. Two tables and a graph.
-- [ ] Explain the aux files
+- [ ] Add an exercise to set up the folder - Kristoffer
+- [ ] Explain the aux files - Kristoffer
+- [ ] Remove packages that are not absolutely needed from blank template - Luiza
+- [ ] Generate all the files needed for this exercise and provide them in a raw folder. Two tables and a graph. - Luiza
 - [X] Edit exercises to export files: Make reference to Stata folder instead of having different tasks for each exported file. This exercise should consist on changing the path globals and running the do file
 - [X] Add an exercise to find out what your file path is by dragging an image to the blank file
 - [X] Instead of having people open the templates, just have them type the code for each exercise
@@ -31,7 +32,8 @@ Todo for this repository:
 - [ ]  
 
 **In Stata export exercise folder:**
-- [ ] Remove all file paths (?)
+- [ ] Remove slashes from commands - Kristoffer
+- [ ] Remove pre-filled file paths
 
 **In R export exercise folder:**
 - [ ] 
