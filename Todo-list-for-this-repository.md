@@ -2,7 +2,7 @@ Todo for this repository:
 
 **In general:**
 - [x] Research how TeXstudio exports pdf. Regarding final file and all auxfiles. 
-- [ ] Set up new workshop for thursday May 18th. Invite Min, Rebecca, Vanessa, Wenqing, Michael, Astrid, Saahil, Lars. - Mrijan
+- [x] Set up new workshop for thursday May 18th. Invite Min, Rebecca, Vanessa, Wenqing, Michael, Astrid, Saahil, Lars. - Mrijan
 
 **On Github:**
 - [x] Re-write README with only instruction on how to download and to get started
@@ -10,7 +10,7 @@ Todo for this repository:
 - [x] Re-organize the repository to be by exercise and not by workshop
 
 **In setup TeXstudio folder:**
-- [ ] Create instructions on how to set up TeXstudio and run Hello World.tex. - Mrijan
+- [x] Create instructions on how to set up TeXstudio and run Hello World.tex. - Mrijan
 - [x] Make reference to this folder in README
 - [ ] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio - Mrijan
 
