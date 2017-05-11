@@ -8,7 +8,7 @@ On Github:
 - [x] Re-organize the repository to be by exercise and not by workshop
 
 In setup TeXstudio folder:
-- [ ] Create instructions on how to set up TeXstudio and run Hello World.tex.
+- [ ] Create instructions on how to set up TeXstudio and run Hello World.tex. - Mrijan
 - [x] Make reference to this folder in README
 
 In exercise 1 folder (Basic Appendix):
