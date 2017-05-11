@@ -18,10 +18,12 @@ In exercise 1 folder (Basic Appendix):
 - [ ] Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio
 - [X] Instead of having people open the templates, just have them type the code for each exercise
 - [X] Make clear they should add the code for each exercise instead of starting a new file 
-- [ ] Add exercises to create the table of contents, list of figures/tables and title
+- [X] Add exercises to create the list of figures/tables and title
 
 In exercise 2 folder (Advance Appendix):
 - [ ] Explain the usage of labels (\ref and tab:)
+- [ ] Add exercises to create sections
+- [ ] Add exercises to create a table of contexts
 
 In exercise 3 folder (Full Document):
 - [ ]  
