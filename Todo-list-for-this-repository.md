@@ -36,8 +36,8 @@ Todo for this repository:
 
 **In Stata export exercise folder:**
 - [ ] Write handout - Mrijan
-- [ ] Remove slashes from commands - Mrijan
-- [ ] Remove pre-filled file paths - Mrijan
+- [x] Remove slashes from commands - Mrijan
+- [x] Remove pre-filled file paths - Mrijan
 
 **In R export exercise folder:**
 - [ ] 
