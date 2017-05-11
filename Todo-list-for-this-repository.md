@@ -10,7 +10,7 @@ Todo for this repository:
 **In setup TeXstudio folder:**
 - [ ] Create instructions on how to set up TeXstudio and run Hello World.tex. - Mrijan
 - [x] Make reference to this folder in README
-- [ ] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio
+- [ ] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio - Mrijan
 
 **In exercise 1 folder (Basic Appendix):**
 - [ ] Add an exercise to set up the folder - Kristoffer
