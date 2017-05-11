@@ -13,11 +13,11 @@ In setup TeXstudio folder:
 
 In exercise 1 folder (Basic Appendix):
 - [ ] Add an exercise to set up the folder
-- [ ] Edit exercises to export files: Make reference to Stata folder instead of having different tasks for each exported file. This exercise should consist on changing the path globals and running the do file
-- [ ] Add an exercise to find out what your file path is by dragging an image to the blank file
+- [X] Edit exercises to export files: Make reference to Stata folder instead of having different tasks for each exported file. This exercise should consist on changing the path globals and running the do file
+- [X] Add an exercise to find out what your file path is by dragging an image to the blank file
 - [ ] Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio
-- [ ] Instead of having people open the templates, just have them type the code for each exercise
-- [ ] Make clear they should add the code for each exercise instead of starting a new file 
+- [X] Instead of having people open the templates, just have them type the code for each exercise
+- [X] Make clear they should add the code for each exercise instead of starting a new file 
 - [ ] Add exercises to create the table of contents, list of figures/tables and title
 
 In exercise 2 folder (Advance Appendix):
