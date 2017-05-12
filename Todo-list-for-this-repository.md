@@ -17,8 +17,8 @@ Todo for this repository:
 **In exercise 1 folder (Basic Appendix):**
 - [x] Add an exercise to set up the folder - Kristoffer
 - [x] Explain the aux files - Kristoffer
-- [ ] Remove packages that are not absolutely needed from blank template - Luiza
-- [ ] Generate all the files needed for this exercise and provide them in a raw folder. Two tables and a graph. - Luiza
+- [X] Remove packages that are not absolutely needed from blank template - Luiza
+- [X] Generate all the files needed for this exercise and provide them in a raw folder. Two tables and a graph. - Luiza
 - [x] Move challenging exercise to Ex 2
 - [X] Edit exercises to export files: Make reference to Stata folder instead of having different tasks for each exported file. This exercise should consist on changing the path globals and running the do file
 - [X] Add an exercise to find out what your file path is by dragging an image to the blank file
