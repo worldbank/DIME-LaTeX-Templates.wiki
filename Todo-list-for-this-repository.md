@@ -47,6 +47,7 @@ Section 3. Show the dynamic aspect of LaTeX
 - [x] Remove slashes from commands - Mrijan
 - [x] Remove pre-filled file paths - Mrijan
 - [ ] Add Mac file path - Mrijan
+- [ ] proof read edits to part 4 - Mrijan
 - [ ] move dynamic part (part 5) to exercise 2 - Mrijan
 - [ ] explain that part "using do-file to edit .tex file" is advanced and is best done after ex 2 is done - Mrijan
 
