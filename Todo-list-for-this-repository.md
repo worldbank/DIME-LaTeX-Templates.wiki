@@ -30,7 +30,7 @@ Todo for this repository:
 
 Section 1. Combine what you learn in Stata/R exercise and in Exercise 1
 
-Section 1. Introduce a lot of intermediate functionality in LaTeX
+Section 2. Introduce a lot of intermediate functionality in LaTeX
 - [ ] Explain the usage of labels (\ref and tab:)
 - [ ] Add exercises to create sections
 - [ ] Add exercises to create a table of contents
