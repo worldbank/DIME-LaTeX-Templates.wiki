@@ -35,9 +35,12 @@ Todo for this repository:
 - [ ]  
 
 **In Stata export exercise folder:**
-- [ ] Write handout - Mrijan
+- [X] Write handout - Mrijan
 - [x] Remove slashes from commands - Mrijan
 - [x] Remove pre-filled file paths - Mrijan
+- [ ] Add Mac file path - Mrijan
+- [ ] move dynamic part (part 5) to exercise 2 - Mrijan
+- [ ] explain that part "using do-file to edit .tex file" is advanced and is best done after ex 2 is done - Mrijan
 
 **In R export exercise folder:**
 - [ ] 
