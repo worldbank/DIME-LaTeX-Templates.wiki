@@ -27,9 +27,17 @@ Todo for this repository:
 - [X] Add exercises to create the list of figures/tables and title
 
 **In exercise 2 folder (Advance Appendix):**
+
+Section 1. Combine what you learn in Stata/R exercise and in Exercise 1
+
+Section 1. Introduce a lot of intermediate functionality in LaTeX
 - [ ] Explain the usage of labels (\ref and tab:)
 - [ ] Add exercises to create sections
 - [ ] Add exercises to create a table of contents
+- [ ] Line spacing
+
+Section 3. Show the dynamic aspect of LaTeX
+
 
 **In exercise 3 folder (Full Document):**
 - [ ]  
