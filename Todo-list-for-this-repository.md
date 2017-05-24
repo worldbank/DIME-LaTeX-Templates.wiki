@@ -29,15 +29,18 @@ Todo for this repository:
 **In exercise 2 folder (Advance Appendix):**
 
 Section 1. Combine what you learn in Stata/R exercise and in Exercise 1
+- ask the user to create at least 2 tables and two figures using his or her own data. This should be done by a Stata do-file or an R script or similar so that can be generated again. If you are using an existing project to generate these, make a new versio of the file as you will be asked to make modifications to the file in the end of this exercise. If you do not have any project or data of your own, use the Stata exercise. Use template to import all your tables and fugues to a latex file using what you learned inn exercise 1. Give them captions.
 
-Section 2. Introduce a lot of intermediate functionality in LaTeX
+Sectqion 2. Introduce a lot of intermediate functionality in LaTeX
 - [ ] Explain the usage of labels (\ref and tab:)
 - [ ] Add exercises to create sections
 - [ ] Add exercises to create a table of contents
 - [ ] Line spacing
 
 Section 3. Show the dynamic aspect of LaTeX
-
+- save the PDF you generated above with a new name. So that it is not overwritten in this exercise.
+- go back to the dofile you used to generate the tables and figures. Make changes to the data, for example drop a 
+Subset of your variables. Then generate the tables and figures again. Make sure that the Tex and png files you generated earlier are overwritten.. Without making any changes to your latex code, run it again to create a new PDF. See how all your tables and figures were updated. Compare this to the PDF you saved using a different name.
 
 **In exercise 3 folder (Full Document):**
 - [ ]  
