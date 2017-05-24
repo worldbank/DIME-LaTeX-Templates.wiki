@@ -1,7 +1,7 @@
 ## Todo for this repository:
 
 **In general:**
-- [ ] add footer to all handouts saying that the most recent version of this file can be found on github.com/worldbank/DIME-LaTeX-Templates
+- [x] add footer to all handouts saying that the most recent version of this file can be found on github.com/worldbank/DIME-LaTeX-Templates
 
 **On Github:**
 
