@@ -9,6 +9,7 @@
 - [ ] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio - Mrijan
 
 **In exercise 1 folder (Basic Appendix):**
+- [ ] Bring back iebaltab? Ahmad's bug is fixed as of next update.
 
 **In exercise 2 folder (Advance Appendix):**
 
