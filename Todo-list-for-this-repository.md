@@ -1,4 +1,4 @@
-Todo for this repository:
+## Todo for this repository:
 
 **In general:**
 - [ ] add footer to all handouts saying that the most recent version of this file can be found on github.com/worldbank/DIME-LaTeX-Templates
@@ -40,7 +40,7 @@ Subset of your variables. Then generate the tables and figures again. Make sure 
 
 ___
 
-##Old and completed tasks
+## Old and completed tasks
 
 **In general:**
 - [x] Research how TeXstudio exports pdf. Regarding final file and all .aux files. 
