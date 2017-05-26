@@ -22,6 +22,7 @@ Sectqion 2. Introduce a lot of intermediate functionality in LaTeX
 - [ ] Add exercises to create sections
 - [ ] Add exercises to create a table of contents
 - [ ] Line spacing
+- [ ] How to flip to landscape. Some tables are so wide that we need the page it is on to be in landscape.
 
 Section 3. Show the dynamic aspect of LaTeX
 - [x] save the PDF you generated above with a new name. So that it is not overwritten in this exercise.
