@@ -32,9 +32,9 @@ Subset of your variables. Then generate the tables and figures again. Make sure 
 - [ ]  
 
 **In Stata export exercise folder:**
-- [ ] Add Mac file path - Mrijan
-- [ ] move dynamic part (part 5) to exercise 2 - Mrijan
-- [ ] explain that part "using do-file to edit .tex file" is advanced and is best done after ex 2 is done - Mrijan
+- [x] Add Mac file path - Mrijan
+- [x] move dynamic part (part 5) to exercise 2 - Mrijan
+- [x] explain that part "using do-file to edit .tex file" is advanced and is best done after ex 2 is done - Mrijan
 
 **In R export exercise folder:**
 - [ ] 
