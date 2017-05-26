@@ -24,8 +24,8 @@ Sectqion 2. Introduce a lot of intermediate functionality in LaTeX
 - [ ] Line spacing
 
 Section 3. Show the dynamic aspect of LaTeX
-- [ ] save the PDF you generated above with a new name. So that it is not overwritten in this exercise.
-- [ ] go back to the dofile you used to generate the tables and figures. Make changes to the data, for example drop a 
+- [x] save the PDF you generated above with a new name. So that it is not overwritten in this exercise.
+- [x] go back to the dofile you used to generate the tables and figures. Make changes to the data, for example drop a 
 Subset of your variables. Then generate the tables and figures again. Make sure that the Tex and png files you generated earlier are overwritten. Without making any changes to your latex code, run it again to create a new PDF. See how all your tables and figures were updated. Compare this to the PDF you saved using a different name.
 
 **In exercise 3 folder (Full Document):**
