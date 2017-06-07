@@ -18,7 +18,7 @@ Section 1. Combine what you learn in Stata/R exercise and in Exercise 1
 - [x] Use template to import all your tables and fugues to a latex file using what you learned inexercise 1. Give them captions.
 
 Sectqion 2. Introduce a lot of intermediate functionality in LaTeX
-- [ ] Explain the usage of labels (\ref and tab:)
+- [x] Explain the usage of labels (\ref and tab:)
 - [x] Add exercises to create sections
 - [x] Add exercises to create a table of contents
 - [x] Line spacing
