@@ -14,8 +14,8 @@
 **In exercise 2 folder (Advance Appendix):**
 
 Section 1. Combine what you learn in Stata/R exercise and in Exercise 1
-- [ ] ask the user to create at least 2 tables and two figures using his or her own data. This should be done by a Stata do-file or an R script or similar so that can be generated again. If you are using an existing project to generate these, make a new versio of the file as you will be asked to make modifications to the file in the end of this exercise. If you do not have any project or data of your own, use the Stata exercise. 
-- [ ] Use template to import all your tables and fugues to a latex file using what you learned inn exercise 1. Give them captions.
+- [x] ask the user to create at least 2 tables and two figures using his or her own data. This should be done by a Stata do-file or an R script or similar so that can be generated again. If you are using an existing project to generate these, make a new versio of the file as you will be asked to make modifications to the file in the end of this exercise. If you do not have any project or data of your own, use the Stata exercise. 
+- [x] Use template to import all your tables and fugues to a latex file using what you learned inexercise 1. Give them captions.
 
 Sectqion 2. Introduce a lot of intermediate functionality in LaTeX
 - [ ] Explain the usage of labels (\ref and tab:)
