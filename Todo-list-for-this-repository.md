@@ -29,8 +29,17 @@ Section 3. Show the dynamic aspect of LaTeX
 - [x] go back to the dofile you used to generate the tables and figures. Make changes to the data, for example drop a 
 Subset of your variables. Then generate the tables and figures again. Make sure that the Tex and png files you generated earlier are overwritten. Without making any changes to your latex code, run it again to create a new PDF. See how all your tables and figures were updated. Compare this to the PDF you saved using a different name.
 
-**In exercise 3 folder (Full Document):**
 - [ ]  
+
+**In exercise 3 folder (Full Document):**
+- [ ] intro - mention how updatedable it is with text and imported tables and grpah
+- Sections to add
+- [ ] To move from ex 2. Line spacing, items
+- [ ] Add math equations
+- [ ] More text formatting, size, font (and same as item 2)
+- [ ] Margins
+- [ ] Float of images and tables
+- [ ] bibliography
 
 **In Stata export exercise folder:**
 - [x] Add Mac file path - Mrijan
