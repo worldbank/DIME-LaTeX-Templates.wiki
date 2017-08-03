@@ -1,3 +1,6 @@
+# Use issues instead of this wiki. 
+Or if you really want to type here, check the box directly and open up the todo-item as an issue
+___
 ## Todo for this repository:
 
 **In general:**
@@ -6,10 +9,10 @@
 **On Github:**
 
 **In setup TeXstudio folder:**
-- [ ] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio - Mrijan
+- [X] Create a cheat sheet. Include for example: Explain the difference between the two compile buttons and create a cheat sheet for TeXstudio - Mrijan
 
 **In exercise 1 folder (Basic Appendix):**
-- [ ] Bring back iebaltab? Ahmad's bug is fixed as of next update.
+- [X] Bring back iebaltab? Ahmad's bug is fixed as of next update.
 
 **In exercise 2 folder (Advance Appendix):**
 
@@ -22,7 +25,7 @@ Sectqion 2. Introduce a lot of intermediate functionality in LaTeX
 - [x] Add exercises to create sections
 - [x] Add exercises to create a table of contents
 - [x] Line spacing
-- [ ] How to flip to landscape. Some tables are so wide that we need the page it is on to be in landscape.
+- [X] How to flip to landscape. Some tables are so wide that we need the page it is on to be in landscape.
 
 Section 3. Show the dynamic aspect of LaTeX
 - [x] save the PDF you generated above with a new name. So that it is not overwritten in this exercise.
@@ -32,26 +35,26 @@ Subset of your variables. Then generate the tables and figures again. Make sure 
 - [ ]  
 
 **In exercise 3 folder (Full Document):**
-- [ ] intro - mention how updatedable it is with text and imported tables and grpah
+- [X] intro - mention how updatedable it is with text and imported tables and graph
 - Sections to add
-- [ ] To move from ex 2. Line spacing, items
-- [ ] Add math equations
-- [ ] More text formatting, size, font (and same as item 2)
-- [ ] Explain environments and create refernce to here from ex 1 and ex 2
-- [ ] Documnent types
-- [ ] Margins
-- [ ] Float of images and tables
-- [ ] bibliography
-- [ ] manually write a table
-- [ ] manually edit a table
-- [ ] draw geometric figures
-- [ ] resolve latex bugs and interpret error code
-- [ ] presentations - Create a beamer template
+- [X] To move from ex 2. Line spacing, items
+- [X] Add math equations
+- [X] More text formatting, size, font (and same as item 2)
+- [X] Explain environments and create reference to here from ex 1 and ex 2
+- [X] Document types
+- [X] Margins
+- [X] Float of images and tables
+- [X] bibliography
+- [X] manually write a table
+- [X] manually edit a table
+- [X] draw geometric figures
+- [X] resolve latex bugs and interpret error code
+- [X] presentations - Create a beamer template
 
 **In R export exercise folder:**
-- [ ] Start with the Stata ex and translate to R
+- [X] Start with the Stata ex and translate to R
 
-___
+
 
 ## Old and completed tasks
 
