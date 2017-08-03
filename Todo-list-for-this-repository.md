@@ -37,9 +37,15 @@ Subset of your variables. Then generate the tables and figures again. Make sure 
 - [ ] To move from ex 2. Line spacing, items
 - [ ] Add math equations
 - [ ] More text formatting, size, font (and same as item 2)
+- [ ] Documnent types
 - [ ] Margins
 - [ ] Float of images and tables
 - [ ] bibliography
+- [ ] manually write a table
+- [ ] manually edit a table
+- [ ] draw geometric figures
+- [ ] resolve latex bugs and interpret error code
+- [ ] presentations - Create a beamer template
 
 **In Stata export exercise folder:**
 - [x] Add Mac file path - Mrijan
@@ -47,7 +53,7 @@ Subset of your variables. Then generate the tables and figures again. Make sure 
 - [x] explain that part "using do-file to edit .tex file" is advanced and is best done after ex 2 is done - Mrijan
 
 **In R export exercise folder:**
-- [ ] 
+- [ ] Start with the Stata ex and translate to R
 
 ___
 
